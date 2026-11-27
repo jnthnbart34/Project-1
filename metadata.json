@@ -1,0 +1,6 @@
+{
+  "name": "EdgeShield",
+  "description": "Managed inbound API gateway, reverse proxy, per-IP rate limiter, and traffic firewall SaaS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
